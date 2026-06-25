@@ -1,0 +1,16 @@
+model:
+  provider: "deepseek"
+  default: "deepseek-v4-pro"
+
+platforms:
+  telegram:
+    enabled: true
+    bot_token: "${TELEGRAM_BOT_TOKEN}"
+
+gateway:
+  host: "0.0.0.0"
+  port: 8642
+
+agent:
+  verbose: true
+  reasoning_effort: "medium"

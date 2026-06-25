@@ -1,0 +1,12 @@
+{"ts": "2026-06-22T14:20:28.006894+00:00", "tag": "gateway.start", "pid": 123, "python": "3.13.5", "platform": "linux", "replace": true, "argv": ["/opt/hermes/.venv/bin/hermes", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-06-22T14:22:08.820574+00:00", "tag": "asyncio.run.returned", "pid": 123, "python": "3.13.5", "platform": "linux", "success": false}
+{"ts": "2026-06-22T14:22:08.879899+00:00", "tag": "gateway.exit_nonzero", "pid": 123, "python": "3.13.5", "platform": "linux"}
+{"ts": "2026-06-22T14:22:08.893341+00:00", "tag": "atexit.hook", "pid": 123, "python": "3.13.5", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-06-22T14:22:24.550546+00:00", "tag": "gateway.start", "pid": 123, "python": "3.13.5", "platform": "linux", "replace": true, "argv": ["/opt/hermes/.venv/bin/hermes", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-06-22T14:24:19.777015+00:00", "tag": "asyncio.run.returned", "pid": 123, "python": "3.13.5", "platform": "linux", "success": false}
+{"ts": "2026-06-22T14:24:19.785598+00:00", "tag": "gateway.exit_nonzero", "pid": 123, "python": "3.13.5", "platform": "linux"}
+{"ts": "2026-06-22T14:24:19.790134+00:00", "tag": "atexit.hook", "pid": 123, "python": "3.13.5", "platform": "linux", "sys_exc": "(None, None, None)"}
+{"ts": "2026-06-22T14:27:12.221510+00:00", "tag": "gateway.start", "pid": 121, "python": "3.13.5", "platform": "linux", "replace": true, "argv": ["/opt/hermes/.venv/bin/hermes", "gateway", "run", "--replace"], "stdin_is_tty": false, "absorb_windows_console_controls": false}
+{"ts": "2026-06-22T14:27:45.912982+00:00", "tag": "asyncio.run.returned", "pid": 121, "python": "3.13.5", "platform": "linux", "success": false}
+{"ts": "2026-06-22T14:27:45.914984+00:00", "tag": "gateway.exit_nonzero", "pid": 121, "python": "3.13.5", "platform": "linux"}
+{"ts": "2026-06-22T14:27:45.919892+00:00", "tag": "atexit.hook", "pid": 121, "python": "3.13.5", "platform": "linux", "sys_exc": "(None, None, None)"}

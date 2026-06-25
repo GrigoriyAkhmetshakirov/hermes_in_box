@@ -1,0 +1,12 @@
+services:
+  hermes:
+    image: nousresearch/hermes-agent:latest
+    container_name: hermes-agent
+    restart: unless-stopped
+    volumes:
+      - ./data:/opt/data
+    env_file:
+      - .env
+    command: ["gateway", "run"]
+    ports:
+      - "8642:8642"

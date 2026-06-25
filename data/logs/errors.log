@@ -1,0 +1,58 @@
+2026-06-22 14:20:30,361 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-06-22 14:20:30,654 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:30,661 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:30,663 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 1s
+2026-06-22 14:20:31,675 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:31,680 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:31,682 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 2/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 2s
+2026-06-22 14:20:33,695 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:33,700 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:33,703 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 3/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 4s
+2026-06-22 14:20:37,718 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:37,723 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:37,725 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 4/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 8s
+2026-06-22 14:20:45,754 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:45,800 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:45,802 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 5/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 15s
+2026-06-22 14:21:00,421 ERROR gateway.run: ✗ telegram error: telegram connect timed out after 30s
+2026-06-22 14:21:00,455 WARNING gateway.run: Gateway started with no connected platforms — 1 platform(s) queued for retry: telegram: telegram connect timed out after 30s
+2026-06-22 14:21:00,466 WARNING gateway.run: No adapter could be created for any of the 1 configured platform(s). Check that required dependencies are installed and credentials are set. Gateway will continue for cron job execution.
+2026-06-22 14:21:31,158 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:31,203 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:31,208 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 1s
+2026-06-22 14:21:32,225 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:32,233 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:32,237 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 2/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 2s
+2026-06-22 14:21:34,251 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:34,256 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:34,258 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 3/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 4s
+2026-06-22 14:21:38,274 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:38,293 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:38,313 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 4/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 8s
+2026-06-22 14:21:46,325 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:46,330 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:46,332 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 5/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 15s
+2026-06-22 14:22:00,835 WARNING gateway.run: Reconnect telegram error: telegram connect timed out after 30s, next retry in 60s
+2026-06-22 14:22:08,110 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.00 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:22:08,803 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.00 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:22:27,217 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-06-22 14:22:37,642 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed (); trying fallback IPs 149.154.166.110
+2026-06-22 14:22:47,658 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.166.110 failed: 
+2026-06-22 14:22:47,660 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: Timed out — retrying in 1s
+2026-06-22 14:22:57,298 ERROR gateway.run: ✗ telegram error: telegram connect timed out after 30s
+2026-06-22 14:22:57,353 WARNING gateway.run: Gateway started with no connected platforms — 1 platform(s) queued for retry: telegram: telegram connect timed out after 30s
+2026-06-22 14:22:57,370 WARNING gateway.run: No adapter could be created for any of the 1 configured platform(s). Check that required dependencies are installed and credentials are set. Gateway will continue for cron job execution.
+2026-06-22 14:23:37,929 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed (); trying fallback IPs 149.154.166.110
+2026-06-22 14:23:47,934 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.166.110 failed: 
+2026-06-22 14:23:47,938 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: Timed out — retrying in 1s
+2026-06-22 14:23:57,820 WARNING gateway.run: Reconnect telegram error: telegram connect timed out after 30s, next retry in 60s
+2026-06-22 14:24:19,246 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.05 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:24:19,673 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.05 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:24:19,718 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.05 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:27:25,137 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed (); trying fallback IPs 149.154.166.110
+2026-06-22 14:27:35,143 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.166.110 failed: 
+2026-06-22 14:27:35,145 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: Timed out — retrying in 1s
+2026-06-22 14:27:44,835 ERROR gateway.run: ✗ telegram error: telegram connect timed out after 30s
+2026-06-22 14:27:44,871 WARNING gateway.run: Gateway started with no connected platforms — 1 platform(s) queued for retry: telegram: telegram connect timed out after 30s
+2026-06-22 14:27:44,958 WARNING gateway.run: No adapter could be created for any of the 1 configured platform(s). Check that required dependencies are installed and credentials are set. Gateway will continue for cron job execution.
+2026-06-22 14:27:45,533 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=119 parent_name=s6-supervise loadavg_1m=1.29 parent_cmdline='s6-supervise gateway-default'

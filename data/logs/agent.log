@@ -1,0 +1,265 @@
+2026-06-22 14:20:20,957 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-06-22 14:20:20,958 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-06-22 14:20:20,962 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-06-22 14:20:20,963 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-06-22 14:20:20,966 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-06-22 14:20:20,966 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-06-22 14:20:21,568 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-06-22 14:20:21,568 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-06-22 14:20:21,585 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-06-22 14:20:21,586 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-06-22 14:20:21,596 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-06-22 14:20:21,597 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-06-22 14:20:21,603 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-06-22 14:20:21,606 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-06-22 14:20:21,612 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-06-22 14:20:21,613 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-06-22 14:20:21,731 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-06-22 14:20:21,732 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-06-22 14:20:21,736 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-06-22 14:20:21,738 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-06-22 14:20:21,746 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-06-22 14:20:21,747 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-06-22 14:20:21,749 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-06-22 14:20:21,750 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-06-22 14:20:21,756 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-06-22 14:20:21,756 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-06-22 14:20:21,763 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-06-22 14:20:21,764 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-06-22 14:20:21,771 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-06-22 14:20:21,771 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-06-22 14:20:21,774 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-06-22 14:20:21,775 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-06-22 14:20:21,778 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-06-22 14:20:21,780 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-06-22 14:20:21,783 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-06-22 14:20:21,786 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-06-22 14:20:26,584 INFO hermes_cli.plugins: Plugin discovery complete: 49 found, 42 enabled
+2026-06-22 14:20:26,615 INFO hermes_cli.plugins: Plugin discovery complete: 49 found, 42 enabled
+2026-06-22 14:20:28,947 INFO tools.tirith_security: tirith not found — downloading latest release for x86_64-unknown-linux-gnu...
+2026-06-22 14:20:30,338 INFO gateway.run: Starting Hermes Gateway...
+2026-06-22 14:20:30,339 INFO gateway.run: Session storage: /opt/data/sessions
+2026-06-22 14:20:30,347 INFO gateway.run: Agent budget: max_iterations=90 (agent.max_turns from config.yaml, or HERMES_MAX_ITERATIONS from .env, or default 90)
+2026-06-22 14:20:30,349 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-06-22 14:20:30,361 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-06-22 14:20:30,410 INFO gateway.run: Connecting to telegram...
+2026-06-22 14:20:30,602 INFO plugins.platforms.telegram.telegram_network: DoH discovery yielded no usable IPs (system DNS: unknown); using seed fallback IPs 149.154.167.220
+2026-06-22 14:20:30,604 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Auto-discovered Telegram fallback IPs: 149.154.167.220
+2026-06-22 14:20:30,606 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Telegram fallback IPs active: 149.154.167.220
+2026-06-22 14:20:30,654 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:30,661 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:30,663 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 1s
+2026-06-22 14:20:31,675 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:31,680 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:31,682 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 2/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 2s
+2026-06-22 14:20:33,695 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:33,700 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:33,703 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 3/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 4s
+2026-06-22 14:20:37,718 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:37,723 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:37,725 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 4/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 8s
+2026-06-22 14:20:45,754 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:20:45,800 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:20:45,802 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 5/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 15s
+2026-06-22 14:21:00,421 ERROR gateway.run: ✗ telegram error: telegram connect timed out after 30s
+2026-06-22 14:21:00,435 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Disconnected from Telegram
+2026-06-22 14:21:00,455 WARNING gateway.run: Gateway started with no connected platforms — 1 platform(s) queued for retry: telegram: telegram connect timed out after 30s
+2026-06-22 14:21:00,466 WARNING gateway.run: No adapter could be created for any of the 1 configured platform(s). Check that required dependencies are installed and credentials are set. Gateway will continue for cron job execution.
+2026-06-22 14:21:00,492 INFO gateway.run: Channel directory built: 0 target(s)
+2026-06-22 14:21:00,495 INFO gateway.run: Starting reconnection watcher for 1 failed platform(s): telegram
+2026-06-22 14:21:00,496 INFO gateway.run: Press Ctrl+C to stop
+2026-06-22 14:21:00,617 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-06-22 14:21:00,630 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-06-22 14:21:00,689 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/opt/data/kanban/.dispatcher.lock)
+2026-06-22 14:21:05,692 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-06-22 14:21:30,767 INFO gateway.run: Reconnecting telegram (attempt 2)...
+2026-06-22 14:21:30,998 INFO plugins.platforms.telegram.telegram_network: DoH discovery yielded no usable IPs (system DNS: unknown); using seed fallback IPs 149.154.167.220
+2026-06-22 14:21:31,001 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Auto-discovered Telegram fallback IPs: 149.154.167.220
+2026-06-22 14:21:31,003 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Telegram fallback IPs active: 149.154.167.220
+2026-06-22 14:21:31,158 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:31,203 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:31,208 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 1s
+2026-06-22 14:21:32,225 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:32,233 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:32,237 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 2/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 2s
+2026-06-22 14:21:34,251 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:34,256 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:34,258 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 3/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 4s
+2026-06-22 14:21:38,274 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:38,293 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:38,313 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 4/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 8s
+2026-06-22 14:21:46,325 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno -2] Name or service not known); trying fallback IPs 149.154.167.220
+2026-06-22 14:21:46,330 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+2026-06-22 14:21:46,332 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 5/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 15s
+2026-06-22 14:22:00,818 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Disconnected from Telegram
+2026-06-22 14:22:00,835 WARNING gateway.run: Reconnect telegram error: telegram connect timed out after 30s, next retry in 60s
+2026-06-22 14:22:08,081 INFO gateway.run: Received SIGTERM — initiating shutdown
+2026-06-22 14:22:08,110 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.00 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:22:08,131 INFO gateway.run: Stopping gateway...
+2026-06-22 14:22:08,167 INFO gateway.run: Shutdown phase: notify_active_sessions done at +0.00s
+2026-06-22 14:22:08,190 INFO gateway.run: Shutdown phase: drain done at +0.02s (drain took 0.02s, timed_out=False, active_at_start=0, active_now=0)
+2026-06-22 14:22:08,197 INFO gateway.run: Shutdown phase: all adapters disconnected at +0.03s
+2026-06-22 14:22:08,760 INFO gateway.run: Shutdown phase: final-cleanup tool kill done at +0.59s
+2026-06-22 14:22:08,780 INFO gateway.run: Shutdown phase: SessionDB close done at +0.61s
+2026-06-22 14:22:08,784 INFO gateway.run: Gateway stopped by an unexpected signal — persisting gateway_state=running so container_boot auto-starts on the next boot (issue #42675)
+2026-06-22 14:22:08,795 INFO gateway.run: Gateway stopped (total teardown 0.63s)
+2026-06-22 14:22:08,802 INFO gateway.run: Received SIGTERM — initiating shutdown
+2026-06-22 14:22:08,803 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.00 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:22:08,813 INFO gateway.run: Gateway housekeeping stopped
+2026-06-22 14:22:08,815 INFO gateway.run: Exiting with code 1 (signal-initiated shutdown without restart request) so systemd Restart=on-failure can revive the gateway.
+2026-06-22 14:22:17,790 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-06-22 14:22:17,792 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-06-22 14:22:17,796 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-06-22 14:22:17,799 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-06-22 14:22:17,801 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-06-22 14:22:17,803 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-06-22 14:22:18,365 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-06-22 14:22:18,379 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-06-22 14:22:18,382 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-06-22 14:22:18,394 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-06-22 14:22:18,404 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-06-22 14:22:18,415 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-06-22 14:22:18,426 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-06-22 14:22:18,466 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-06-22 14:22:18,480 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-06-22 14:22:18,488 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-06-22 14:22:18,577 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-06-22 14:22:18,584 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-06-22 14:22:18,591 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-06-22 14:22:18,594 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-06-22 14:22:18,599 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-06-22 14:22:18,616 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-06-22 14:22:18,623 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-06-22 14:22:18,626 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-06-22 14:22:18,631 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-06-22 14:22:18,637 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-06-22 14:22:18,640 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-06-22 14:22:18,647 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-06-22 14:22:18,656 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-06-22 14:22:18,661 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-06-22 14:22:18,665 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-06-22 14:22:18,674 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-06-22 14:22:18,681 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-06-22 14:22:18,684 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-06-22 14:22:18,688 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-06-22 14:22:18,695 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-06-22 14:22:22,283 INFO hermes_cli.plugins: Plugin discovery complete: 49 found, 42 enabled
+2026-06-22 14:22:22,425 INFO hermes_cli.plugins: Plugin discovery complete: 49 found, 42 enabled
+2026-06-22 14:22:27,196 INFO gateway.run: Starting Hermes Gateway...
+2026-06-22 14:22:27,197 INFO gateway.run: Session storage: /opt/data/sessions
+2026-06-22 14:22:27,203 INFO gateway.run: Agent budget: max_iterations=90 (agent.max_turns from config.yaml, or HERMES_MAX_ITERATIONS from .env, or default 90)
+2026-06-22 14:22:27,205 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-06-22 14:22:27,217 WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+2026-06-22 14:22:27,267 INFO gateway.run: Previous gateway exited cleanly — skipping session suspension
+2026-06-22 14:22:27,282 INFO gateway.run: Connecting to telegram...
+2026-06-22 14:22:27,588 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Auto-discovered Telegram fallback IPs: 149.154.166.110
+2026-06-22 14:22:27,590 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Telegram fallback IPs active: 149.154.166.110
+2026-06-22 14:22:37,642 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed (); trying fallback IPs 149.154.166.110
+2026-06-22 14:22:47,658 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.166.110 failed: 
+2026-06-22 14:22:47,660 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: Timed out — retrying in 1s
+2026-06-22 14:22:57,298 ERROR gateway.run: ✗ telegram error: telegram connect timed out after 30s
+2026-06-22 14:22:57,318 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Disconnected from Telegram
+2026-06-22 14:22:57,353 WARNING gateway.run: Gateway started with no connected platforms — 1 platform(s) queued for retry: telegram: telegram connect timed out after 30s
+2026-06-22 14:22:57,370 WARNING gateway.run: No adapter could be created for any of the 1 configured platform(s). Check that required dependencies are installed and credentials are set. Gateway will continue for cron job execution.
+2026-06-22 14:22:57,505 INFO gateway.run: Channel directory built: 0 target(s)
+2026-06-22 14:22:57,510 INFO gateway.run: Starting reconnection watcher for 1 failed platform(s): telegram
+2026-06-22 14:22:57,521 INFO gateway.run: Press Ctrl+C to stop
+2026-06-22 14:22:57,696 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-06-22 14:22:57,710 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-06-22 14:22:57,754 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/opt/data/kanban/.dispatcher.lock)
+2026-06-22 14:23:02,758 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-06-22 14:23:27,787 INFO gateway.run: Reconnecting telegram (attempt 2)...
+2026-06-22 14:23:27,882 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Auto-discovered Telegram fallback IPs: 149.154.166.110
+2026-06-22 14:23:27,884 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Telegram fallback IPs active: 149.154.166.110
+2026-06-22 14:23:37,929 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed (); trying fallback IPs 149.154.166.110
+2026-06-22 14:23:47,934 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.166.110 failed: 
+2026-06-22 14:23:47,938 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: Timed out — retrying in 1s
+2026-06-22 14:23:57,810 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Disconnected from Telegram
+2026-06-22 14:23:57,820 WARNING gateway.run: Reconnect telegram error: telegram connect timed out after 30s, next retry in 60s
+2026-06-22 14:24:19,236 INFO gateway.run: Received SIGTERM — initiating shutdown
+2026-06-22 14:24:19,246 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.05 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:24:19,256 INFO gateway.run: Stopping gateway...
+2026-06-22 14:24:19,266 INFO gateway.run: Shutdown phase: notify_active_sessions done at +0.00s
+2026-06-22 14:24:19,309 INFO gateway.run: Shutdown phase: drain done at +0.04s (drain took 0.04s, timed_out=False, active_at_start=0, active_now=0)
+2026-06-22 14:24:19,339 INFO gateway.run: Shutdown phase: all adapters disconnected at +0.07s
+2026-06-22 14:24:19,650 INFO gateway.run: Shutdown phase: final-cleanup tool kill done at +0.38s
+2026-06-22 14:24:19,653 INFO gateway.run: Shutdown phase: SessionDB close done at +0.39s
+2026-06-22 14:24:19,657 INFO gateway.run: Gateway stopped by an unexpected signal — persisting gateway_state=running so container_boot auto-starts on the next boot (issue #42675)
+2026-06-22 14:24:19,666 INFO gateway.run: Gateway stopped (total teardown 0.40s)
+2026-06-22 14:24:19,671 INFO gateway.run: Received SIGTERM — initiating shutdown
+2026-06-22 14:24:19,673 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.05 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:24:19,713 INFO gateway.run: Received SIGTERM — initiating shutdown
+2026-06-22 14:24:19,718 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=120 parent_name=s6-supervise loadavg_1m=1.05 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:24:19,758 INFO gateway.run: Gateway housekeeping stopped
+2026-06-22 14:24:19,768 INFO gateway.run: Exiting with code 1 (signal-initiated shutdown without restart request) so systemd Restart=on-failure can revive the gateway.
+2026-06-22 14:27:07,080 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-06-22 14:27:07,081 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-06-22 14:27:07,083 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-06-22 14:27:07,086 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-06-22 14:27:07,088 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-06-22 14:27:07,090 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-06-22 14:27:07,481 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-06-22 14:27:07,486 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-06-22 14:27:07,488 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-06-22 14:27:07,493 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-06-22 14:27:07,492 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-06-22 14:27:07,496 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-06-22 14:27:07,499 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-06-22 14:27:07,502 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-06-22 14:27:07,507 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-06-22 14:27:07,511 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-06-22 14:27:07,630 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-06-22 14:27:07,634 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-06-22 14:27:07,634 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-06-22 14:27:07,640 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-06-22 14:27:07,641 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-06-22 14:27:07,642 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-06-22 14:27:07,648 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-06-22 14:27:07,649 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-06-22 14:27:07,653 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-06-22 14:27:07,656 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-06-22 14:27:07,663 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-06-22 14:27:07,668 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-06-22 14:27:07,670 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-06-22 14:27:07,673 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-06-22 14:27:07,676 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-06-22 14:27:07,676 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-06-22 14:27:07,679 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-06-22 14:27:07,683 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-06-22 14:27:07,683 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-06-22 14:27:07,688 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-06-22 14:27:10,684 INFO hermes_cli.plugins: Plugin discovery complete: 49 found, 42 enabled
+2026-06-22 14:27:10,684 INFO hermes_cli.plugins: Plugin discovery complete: 49 found, 42 enabled
+2026-06-22 14:27:14,700 INFO gateway.run: Starting Hermes Gateway...
+2026-06-22 14:27:14,702 INFO gateway.run: Session storage: /opt/data/sessions
+2026-06-22 14:27:14,710 INFO gateway.run: Agent budget: max_iterations=90 (agent.max_turns from config.yaml, or HERMES_MAX_ITERATIONS from .env, or default 90)
+2026-06-22 14:27:14,712 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-06-22 14:27:14,753 INFO gateway.run: Previous gateway exited cleanly — skipping session suspension
+2026-06-22 14:27:14,818 INFO gateway.run: Connecting to telegram...
+2026-06-22 14:27:15,073 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Auto-discovered Telegram fallback IPs: 149.154.166.110
+2026-06-22 14:27:15,075 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Telegram fallback IPs active: 149.154.166.110
+2026-06-22 14:27:25,137 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Primary api.telegram.org connection failed (); trying fallback IPs 149.154.166.110
+2026-06-22 14:27:35,143 WARNING plugins.platforms.telegram.telegram_network: [Telegram] Fallback IP 149.154.166.110 failed: 
+2026-06-22 14:27:35,145 WARNING hermes_plugins.telegram_platform.adapter: [Telegram] Connect attempt 1/8 failed: Timed out — retrying in 1s
+2026-06-22 14:27:44,835 ERROR gateway.run: ✗ telegram error: telegram connect timed out after 30s
+2026-06-22 14:27:44,850 INFO hermes_plugins.telegram_platform.adapter: [Telegram] Disconnected from Telegram
+2026-06-22 14:27:44,871 WARNING gateway.run: Gateway started with no connected platforms — 1 platform(s) queued for retry: telegram: telegram connect timed out after 30s
+2026-06-22 14:27:44,958 WARNING gateway.run: No adapter could be created for any of the 1 configured platform(s). Check that required dependencies are installed and credentials are set. Gateway will continue for cron job execution.
+2026-06-22 14:27:45,028 INFO gateway.run: Channel directory built: 0 target(s)
+2026-06-22 14:27:45,032 INFO gateway.run: Starting reconnection watcher for 1 failed platform(s): telegram
+2026-06-22 14:27:45,033 INFO gateway.run: Press Ctrl+C to stop
+2026-06-22 14:27:45,162 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-06-22 14:27:45,174 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-06-22 14:27:45,289 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/opt/data/kanban/.dispatcher.lock)
+2026-06-22 14:27:45,525 INFO gateway.run: Received SIGTERM — initiating shutdown
+2026-06-22 14:27:45,533 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no parent_pid=119 parent_name=s6-supervise loadavg_1m=1.29 parent_cmdline='s6-supervise gateway-default'
+2026-06-22 14:27:45,546 INFO gateway.run: Stopping gateway...
+2026-06-22 14:27:45,551 INFO gateway.run: Shutdown phase: notify_active_sessions done at +0.00s
+2026-06-22 14:27:45,561 INFO gateway.run: Shutdown phase: drain done at +0.01s (drain took 0.01s, timed_out=False, active_at_start=0, active_now=0)
+2026-06-22 14:27:45,567 INFO gateway.run: Shutdown phase: all adapters disconnected at +0.02s
+2026-06-22 14:27:45,887 INFO gateway.run: Shutdown phase: final-cleanup tool kill done at +0.34s
+2026-06-22 14:27:45,889 INFO gateway.run: Shutdown phase: SessionDB close done at +0.34s
+2026-06-22 14:27:45,894 INFO gateway.run: Gateway stopped by an unexpected signal — persisting gateway_state=running so container_boot auto-starts on the next boot (issue #42675)
+2026-06-22 14:27:45,901 INFO gateway.run: Gateway stopped (total teardown 0.35s)
+2026-06-22 14:27:45,905 INFO gateway.run: Gateway housekeeping stopped
+2026-06-22 14:27:45,907 INFO gateway.run: Exiting with code 1 (signal-initiated shutdown without restart request) so systemd Restart=on-failure can revive the gateway.
